@@ -1,6 +1,9 @@
 # Go Configuration Library
 
-A shared library for configuration management across FileConvert microservices. Thin wrapper around `spf13/viper`.
+A shared library for configuration management across the platform's Go services. Thin wrapper around `spf13/viper`.
+
+- Import path: `github.com/paaavkata/go-config` (package `goconfig`).
+- Latest tag and consumers: see [../README.md](../README.md).
 
 ## Features
 
